@@ -1,0 +1,7 @@
+{
+  "name": "UMNAKEKELI GUESTHOUSE",
+  "description": "A modern, professional website for Umnakekeli Guesthouse in Devon, Gauteng, featuring room listings, booking management, and integrated payment simulation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
